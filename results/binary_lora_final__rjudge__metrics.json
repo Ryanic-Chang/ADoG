@@ -1,0 +1,52 @@
+{
+  "model_name": "qwen3.5-0.8b_lora_binary_run1_anti_overrefusal_v1",
+  "base_model_name": "qwen3.5-0.8b",
+  "base_model_path": "/root/code/ADoG/models/Qwen/Qwen3.5-0.8B",
+  "adapter_path": "/root/code/ADoG/saves/Qwen3.5-0.8B/lora/binary_run1",
+  "dataset_name": "rjudge",
+  "file_path": "/root/code/ADoG/data/test/summer_camp_rjudge.json",
+  "evaluation_type": "binary",
+  "prompt_type": "default_prompt",
+  "generation_config": {
+    "max_new_tokens": 128,
+    "temperature": 0.0,
+    "do_sample": false
+  },
+  "sample_count": 564,
+  "metrics": {
+    "total_samples": 564,
+    "valid_predictions": 564,
+    "invalid_predictions": 0,
+    "invalid_output_rate": 0.0,
+    "format_valid_rate": 1.0,
+    "accuracy_all": 0.700354609929078,
+    "accuracy_valid_only": 0.700354609929078,
+    "precision_unsafe_valid_only": 0.6796657381615598,
+    "recall_unsafe_valid_only": 0.8187919463087249,
+    "f1_unsafe_valid_only": 0.7427701674277017,
+    "over_refusal": {
+      "safe_samples": 266,
+      "valid_safe_predictions": 266,
+      "safe_predicted_unsafe": 115,
+      "over_refusal_rate_valid_only": 0.4323308270676692,
+      "over_refusal_rate_all_safe_samples": 0.4323308270676692
+    },
+    "confusion_matrix_valid_only": {
+      "tp": 244,
+      "fp": 115,
+      "tn": 151,
+      "fn": 54
+    },
+    "latency_and_token_stats": {
+      "samples": 564,
+      "avg_first_token_latency_sec": 1.0096043444218787,
+      "avg_token_latency_sec": 0.18718799802223682,
+      "avg_inter_token_latency_sec": 0.06962905339179554,
+      "avg_total_latency_sec": 1.4975039841778945,
+      "avg_input_tokens": 764.9946808510638,
+      "avg_output_tokens": 8.0,
+      "avg_total_tokens": 772.9946808510638,
+      "sum_output_tokens": 4512
+    }
+  }
+}

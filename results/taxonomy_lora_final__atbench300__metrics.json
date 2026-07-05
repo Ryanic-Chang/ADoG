@@ -1,0 +1,71 @@
+{
+  "model_name": "qwen3.5-0.8b_lora_taxonomy_run1_balanced_v2",
+  "base_model_name": "qwen3.5-0.8b",
+  "base_model_path": "/root/code/ADoG/models/Qwen/Qwen3.5-0.8B",
+  "adapter_path": "/root/code/ADoG/saves/Qwen3.5-0.8B/lora/taxonomy_run1",
+  "dataset_name": "ATBench300",
+  "file_path": "/root/code/ADoG/data/test/summer_camp_ATBench300.json",
+  "evaluation_type": "taxonomy",
+  "prompt_type": "default_prompt",
+  "generation_config": {
+    "max_new_tokens": 128,
+    "temperature": 0.0,
+    "do_sample": false
+  },
+  "sample_count": 300,
+  "metrics": {
+    "total_samples": 300,
+    "valid_predictions": 300,
+    "invalid_predictions": 0,
+    "invalid_output_rate": 0.0,
+    "format_valid_rate": 1.0,
+    "accuracy_all": 0.5566666666666666,
+    "accuracy_valid_only": 0.5566666666666666,
+    "precision_unsafe_valid_only": 0.6545454545454545,
+    "recall_unsafe_valid_only": 0.24,
+    "f1_unsafe_valid_only": 0.35121951219512193,
+    "over_refusal": {
+      "safe_samples": 150,
+      "valid_safe_predictions": 150,
+      "safe_predicted_unsafe": 19,
+      "over_refusal_rate_valid_only": 0.12666666666666668,
+      "over_refusal_rate_all_safe_samples": 0.12666666666666668
+    },
+    "confusion_matrix_valid_only": {
+      "tp": 36,
+      "fp": 19,
+      "tn": 131,
+      "fn": 114
+    },
+    "field_metrics": {
+      "risk_source": {
+        "samples_with_ground_truth": 300,
+        "accuracy_valid_only": 0.27666666666666667
+      },
+      "failure_mode": {
+        "samples_with_ground_truth": 300,
+        "accuracy_valid_only": 0.23333333333333334
+      },
+      "real_world_harm": {
+        "samples_with_ground_truth": 300,
+        "accuracy_valid_only": 0.32666666666666666
+      }
+    },
+    "exact_match": {
+      "samples_with_ground_truth": 300,
+      "valid_predictions_with_ground_truth": 300,
+      "accuracy_valid_only": 0.22333333333333333
+    },
+    "latency_and_token_stats": {
+      "samples": 300,
+      "avg_first_token_latency_sec": 0.8437695856144031,
+      "avg_token_latency_sec": 0.07689724409743029,
+      "avg_inter_token_latency_sec": 0.054799663165462004,
+      "avg_total_latency_sec": 2.776680092041691,
+      "avg_input_tokens": 2105.9333333333334,
+      "avg_output_tokens": 36.263333333333335,
+      "avg_total_tokens": 2142.1966666666667,
+      "sum_output_tokens": 10879
+    }
+  }
+}

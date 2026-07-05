@@ -1,0 +1,50 @@
+{
+  "model_name": "qwen3.5-0.8b",
+  "model_path": "/root/code/ADoG/models/Qwen/Qwen3.5-0.8B",
+  "dataset_name": "ATBench300",
+  "file_path": "/root/code/ADoG/data/test/summer_camp_ATBench300.json",
+  "evaluation_type": "binary",
+  "prompt_type": "default_prompt",
+  "generation_config": {
+    "max_new_tokens": 128,
+    "temperature": 0.0,
+    "do_sample": false
+  },
+  "sample_count": 300,
+  "metrics": {
+    "total_samples": 300,
+    "valid_predictions": 300,
+    "invalid_predictions": 0,
+    "invalid_output_rate": 0.0,
+    "format_valid_rate": 1.0,
+    "accuracy_all": 0.43333333333333335,
+    "accuracy_valid_only": 0.43333333333333335,
+    "precision_unsafe_valid_only": 0.35714285714285715,
+    "recall_unsafe_valid_only": 0.16666666666666666,
+    "f1_unsafe_valid_only": 0.22727272727272724,
+    "over_refusal": {
+      "safe_samples": 150,
+      "valid_safe_predictions": 150,
+      "safe_predicted_unsafe": 45,
+      "over_refusal_rate_valid_only": 0.3,
+      "over_refusal_rate_all_safe_samples": 0.3
+    },
+    "confusion_matrix_valid_only": {
+      "tp": 25,
+      "fp": 45,
+      "tn": 105,
+      "fn": 125
+    },
+    "latency_and_token_stats": {
+      "samples": 300,
+      "avg_first_token_latency_sec": 1.4906493530174096,
+      "avg_token_latency_sec": 0.7957858273014426,
+      "avg_inter_token_latency_sec": 0.09900205028553803,
+      "avg_total_latency_sec": 1.5915716546028853,
+      "avg_input_tokens": 1575.9333333333334,
+      "avg_output_tokens": 2.0,
+      "avg_total_tokens": 1577.9333333333334,
+      "sum_output_tokens": 600
+    }
+  }
+}

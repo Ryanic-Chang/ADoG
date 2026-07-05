@@ -1,0 +1,77 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.nox/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.code-workspace
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and local environment files
+*.log
+!results/*.log
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local model files: keep directory placeholders only
+models/**
+!models/**/
+!models/**/README.md
+!models/**/.gitkeep
+
+# Local training outputs: keep directory placeholders only
+saves/**
+!saves/**/
+!saves/**/README.md
+!saves/**/.gitkeep
+
+# Dataset files: keep scripts plus directory placeholders only
+data/raw_train/**
+!data/raw_train/README.md
+!data/raw_train/.gitkeep
+
+data/cleaned_train/**
+!data/cleaned_train/README.md
+!data/cleaned_train/.gitkeep
+
+data/processed_binary/**
+!data/processed_binary/README.md
+!data/processed_binary/.gitkeep
+
+data/processed_taxonomy/**
+!data/processed_taxonomy/README.md
+!data/processed_taxonomy/.gitkeep
+
+data/test/**
+!data/test/README.md
+!data/test/.gitkeep
+
+# Preserve vendored LLaMA-Factory contents, but ignore backed up nested git metadata
+LLaMA-Factory/.git_local_backup/

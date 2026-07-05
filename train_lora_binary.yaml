@@ -1,0 +1,43 @@
+# ==================== 基础模型与输出 ====================
+model_name_or_path: /root/code/ADoG/models/Qwen/Qwen3.5-0.8B
+output_dir: /root/code/ADoG/saves/Qwen3.5-0.8B/lora/binary_run1
+
+# ==================== 训练方法 ====================
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+
+# ==================== 数据集配置 ====================
+dataset_dir: /root/code/ADoG/LLaMA-Factory/data
+dataset: adog_binary_train
+eval_dataset: adog_binary_val
+template: qwen
+cutoff_len: 4096
+overwrite_cache: true
+preprocessing_num_workers: 16
+
+# ==================== 训练超参数 ====================
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 5.0e-5
+num_train_epochs: 3.0
+max_grad_norm: 1.0
+optim: adamw_torch
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+# ==================== 评估与日志 ====================
+eval_strategy: steps
+eval_steps: 100
+logging_steps: 10
+save_steps: 100
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+plot_loss: true
